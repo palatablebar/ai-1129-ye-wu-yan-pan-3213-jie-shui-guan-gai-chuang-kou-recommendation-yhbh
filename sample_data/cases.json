@@ -1,0 +1,872 @@
+{
+  "normal": {
+    "name": "周日早班灌溉 · 11 月 29 日",
+    "query": "全部",
+    "as_of": "2026-11-29T05:25:00+08:00",
+    "opens_at": "2026-11-29T06:00:00+08:00",
+    "closes_at": "2026-11-29T09:10:00+08:00",
+    "budget_liters": 530,
+    "min_cycle_liters": 30,
+    "max_crew_walk_min": 12,
+    "zones": [
+      {
+        "name": "中轴草地",
+        "area_m2": 45,
+        "target_pct": 31,
+        "crop": "黑麦草",
+        "soil": "砂壤土",
+        "root_depth_mm": 110,
+        "maximum_mm": 8,
+        "efficiency": 0.75
+      },
+      {
+        "name": "北侧花境",
+        "area_m2": 33,
+        "target_pct": 37,
+        "crop": "茶花",
+        "soil": "壤土",
+        "root_depth_mm": 90,
+        "maximum_mm": 8.5,
+        "efficiency": 0.84
+      },
+      {
+        "name": "温室苗圃",
+        "area_m2": 25,
+        "target_pct": 38,
+        "crop": "樱草",
+        "soil": "泥炭土",
+        "root_depth_mm": 80,
+        "maximum_mm": 7,
+        "efficiency": 0.89
+      },
+      {
+        "name": "东侧迎宾带",
+        "area_m2": 46,
+        "target_pct": 29,
+        "crop": "黑麦草",
+        "soil": "砂壤土",
+        "root_depth_mm": 120,
+        "maximum_mm": 6,
+        "efficiency": 0.7
+      }
+    ],
+    "probes": [
+      {
+        "zone": "中轴草地",
+        "probe": "CX-17",
+        "pct": 20.1,
+        "measured_at": "2026-11-29T04:43:00+08:00",
+        "arrived_at": "2026-11-29T04:44:00+08:00"
+      },
+      {
+        "zone": "中轴草地",
+        "probe": "CX-22",
+        "pct": 20.7,
+        "measured_at": "2026-11-29T04:40:00+08:00",
+        "arrived_at": "2026-11-29T04:43:00+08:00"
+      },
+      {
+        "zone": "北侧花境",
+        "probe": "BH-08",
+        "pct": 24.3,
+        "measured_at": "2026-11-29T04:59:00+08:00",
+        "arrived_at": "2026-11-29T05:04:00+08:00"
+      },
+      {
+        "zone": "北侧花境",
+        "probe": "BH-10",
+        "pct": 25,
+        "measured_at": "2026-11-29T04:55:00+08:00",
+        "arrived_at": "2026-11-29T04:58:00+08:00"
+      },
+      {
+        "zone": "北侧花境",
+        "probe": "BH-10",
+        "pct": 36,
+        "measured_at": "2026-11-29T05:12:00+08:00",
+        "arrived_at": "2026-11-29T05:55:00+08:00"
+      },
+      {
+        "zone": "温室苗圃",
+        "probe": "WS-05",
+        "pct": 27.1,
+        "measured_at": "2026-11-29T04:58:00+08:00",
+        "arrived_at": "2026-11-29T04:59:00+08:00"
+      },
+      {
+        "zone": "温室苗圃",
+        "probe": "WS-07",
+        "pct": 27.2,
+        "measured_at": "2026-11-29T04:57:00+08:00",
+        "arrived_at": "2026-11-29T05:03:00+08:00"
+      },
+      {
+        "zone": "东侧迎宾带",
+        "probe": "DY-01",
+        "pct": 32.4,
+        "measured_at": "2026-11-29T04:42:00+08:00",
+        "arrived_at": "2026-11-29T04:47:00+08:00"
+      },
+      {
+        "zone": "东侧迎宾带",
+        "probe": "DY-06",
+        "pct": 31.8,
+        "measured_at": "2026-11-29T04:44:00+08:00",
+        "arrived_at": "2026-11-29T04:47:00+08:00"
+      },
+      {
+        "zone": "东侧迎宾带",
+        "probe": "DY-06",
+        "pct": 180,
+        "measured_at": "2026-11-29T04:46:00+08:00",
+        "arrived_at": "2026-11-29T04:48:00+08:00"
+      }
+    ],
+    "gauge": [
+      {
+        "zone": "中轴草地",
+        "observation": "RG-228-C",
+        "ended_at": "2026-11-29T03:44:00+08:00",
+        "posted_at": "2026-11-29T03:50:00+08:00",
+        "mm": 0.4
+      },
+      {
+        "zone": "北侧花境",
+        "observation": "RG-228-N",
+        "ended_at": "2026-11-29T03:45:00+08:00",
+        "posted_at": "2026-11-29T03:50:00+08:00",
+        "mm": 0.7
+      }
+    ],
+    "history": [
+      {
+        "id": "I-1106-C",
+        "soil": "砂壤土",
+        "crop": "黑麦草",
+        "before_pct": 20.2,
+        "rain_mm": 0.4,
+        "applied_mm": 7.5,
+        "runoff": 0.05,
+        "finished_at": "2026-11-06T17:00:00+08:00"
+      },
+      {
+        "id": "I-1111-C",
+        "soil": "砂壤土",
+        "crop": "黑麦草",
+        "before_pct": 22,
+        "rain_mm": 0,
+        "applied_mm": 5.8,
+        "runoff": 0.08,
+        "finished_at": "2026-11-11T17:00:00+08:00"
+      },
+      {
+        "id": "I-1129-C",
+        "soil": "砂壤土",
+        "crop": "黑麦草",
+        "before_pct": 20.4,
+        "rain_mm": 0.4,
+        "applied_mm": 10,
+        "runoff": 0.03,
+        "finished_at": "2026-11-29T17:00:00+08:00"
+      },
+      {
+        "id": "I-1120-N",
+        "soil": "壤土",
+        "crop": "茶花",
+        "before_pct": 24,
+        "rain_mm": 0.6,
+        "applied_mm": 6.2,
+        "runoff": 0.03,
+        "finished_at": "2026-11-20T17:00:00+08:00"
+      },
+      {
+        "id": "I-1113-N",
+        "soil": "壤土",
+        "crop": "茶花",
+        "before_pct": 25,
+        "rain_mm": 0.2,
+        "applied_mm": 7.8,
+        "runoff": 0.08,
+        "finished_at": "2026-11-13T17:00:00+08:00"
+      },
+      {
+        "id": "I-1114-N",
+        "soil": "壤土",
+        "crop": "茶花",
+        "before_pct": 24.8,
+        "rain_mm": 0.5,
+        "applied_mm": 9.9,
+        "runoff": 0.32,
+        "finished_at": "2026-11-14T17:00:00+08:00"
+      },
+      {
+        "id": "I-1116-W",
+        "soil": "泥炭土",
+        "crop": "樱草",
+        "before_pct": 27,
+        "rain_mm": 0,
+        "applied_mm": 5.9,
+        "runoff": 0.03,
+        "finished_at": "2026-11-16T17:00:00+08:00"
+      },
+      {
+        "id": "I-1121-W",
+        "soil": "泥炭土",
+        "crop": "樱草",
+        "before_pct": 26,
+        "rain_mm": 0,
+        "applied_mm": 6.3,
+        "runoff": 0.09,
+        "finished_at": "2026-11-21T17:00:00+08:00"
+      }
+    ],
+    "water_lines": [
+      {
+        "zone": "中轴草地",
+        "outlet": "阀 C-02",
+        "opens_at": "2026-11-29T06:00:00+08:00",
+        "closes_at": "2026-11-29T07:05:00+08:00",
+        "liters_min": 11.4,
+        "crew_walk_min": 3
+      },
+      {
+        "zone": "中轴草地",
+        "outlet": "阀 C-03",
+        "opens_at": "2026-11-29T08:00:00+08:00",
+        "closes_at": "2026-11-29T08:58:00+08:00",
+        "liters_min": 9,
+        "crew_walk_min": 4
+      },
+      {
+        "zone": "北侧花境",
+        "outlet": "阀 N-05",
+        "opens_at": "2026-11-29T06:20:00+08:00",
+        "closes_at": "2026-11-29T08:32:00+08:00",
+        "liters_min": 8,
+        "crew_walk_min": 8
+      },
+      {
+        "zone": "温室苗圃",
+        "outlet": "阀 W-07",
+        "opens_at": "2026-11-29T07:30:00+08:00",
+        "closes_at": "2026-11-29T08:55:00+08:00",
+        "liters_min": 12,
+        "crew_walk_min": 5
+      },
+      {
+        "zone": "东侧迎宾带",
+        "outlet": "阀 E-10",
+        "opens_at": "2026-11-29T08:12:00+08:00",
+        "closes_at": "2026-11-29T09:08:00+08:00",
+        "liters_min": 9,
+        "crew_walk_min": 4
+      },
+      {
+        "zone": "北侧花境",
+        "outlet": "阀 N-01",
+        "opens_at": "2026-11-29T06:05:00+08:00",
+        "closes_at": "2026-11-29T06:30:00+08:00",
+        "liters_min": 9,
+        "crew_walk_min": 17
+      }
+    ],
+    "closures": [
+      {
+        "zone": "*",
+        "reason": "市政管压巡检",
+        "opens_at": "2026-11-29T06:31:00+08:00",
+        "closes_at": "2026-11-29T06:42:00+08:00"
+      },
+      {
+        "zone": "中轴草地",
+        "reason": "晨跑线路开放",
+        "opens_at": "2026-11-29T07:00:00+08:00",
+        "closes_at": "2026-11-29T08:00:00+08:00"
+      },
+      {
+        "zone": "北侧花境",
+        "reason": "花境软管检修",
+        "opens_at": "2026-11-29T07:16:00+08:00",
+        "closes_at": "2026-11-29T07:45:00+08:00"
+      }
+    ]
+  },
+  "edge": {
+    "name": "供水降载 · 阀门停用",
+    "query": "全部",
+    "as_of": "2026-11-29T05:25:00+08:00",
+    "opens_at": "2026-11-29T06:00:00+08:00",
+    "closes_at": "2026-11-29T09:10:00+08:00",
+    "budget_liters": 310,
+    "min_cycle_liters": 30,
+    "max_crew_walk_min": 12,
+    "zones": [
+      {
+        "name": "中轴草地",
+        "area_m2": 45,
+        "target_pct": 31,
+        "crop": "黑麦草",
+        "soil": "砂壤土",
+        "root_depth_mm": 110,
+        "maximum_mm": 8,
+        "efficiency": 0.75
+      },
+      {
+        "name": "北侧花境",
+        "area_m2": 33,
+        "target_pct": 37,
+        "crop": "茶花",
+        "soil": "壤土",
+        "root_depth_mm": 90,
+        "maximum_mm": 8.5,
+        "efficiency": 0.84
+      },
+      {
+        "name": "温室苗圃",
+        "area_m2": 25,
+        "target_pct": 38,
+        "crop": "樱草",
+        "soil": "泥炭土",
+        "root_depth_mm": 80,
+        "maximum_mm": 7,
+        "efficiency": 0.89
+      },
+      {
+        "name": "东侧迎宾带",
+        "area_m2": 46,
+        "target_pct": 29,
+        "crop": "黑麦草",
+        "soil": "砂壤土",
+        "root_depth_mm": 120,
+        "maximum_mm": 6,
+        "efficiency": 0.7
+      }
+    ],
+    "probes": [
+      {
+        "zone": "中轴草地",
+        "probe": "CX-17",
+        "pct": 20.1,
+        "measured_at": "2026-11-29T04:43:00+08:00",
+        "arrived_at": "2026-11-29T04:44:00+08:00"
+      },
+      {
+        "zone": "中轴草地",
+        "probe": "CX-22",
+        "pct": 20.7,
+        "measured_at": "2026-11-29T04:40:00+08:00",
+        "arrived_at": "2026-11-29T04:43:00+08:00"
+      },
+      {
+        "zone": "北侧花境",
+        "probe": "BH-08",
+        "pct": 24.3,
+        "measured_at": "2026-11-29T04:59:00+08:00",
+        "arrived_at": "2026-11-29T05:04:00+08:00"
+      },
+      {
+        "zone": "北侧花境",
+        "probe": "BH-10",
+        "pct": 25,
+        "measured_at": "2026-11-29T04:55:00+08:00",
+        "arrived_at": "2026-11-29T04:58:00+08:00"
+      },
+      {
+        "zone": "北侧花境",
+        "probe": "BH-10",
+        "pct": 36,
+        "measured_at": "2026-11-29T05:12:00+08:00",
+        "arrived_at": "2026-11-29T05:55:00+08:00"
+      },
+      {
+        "zone": "温室苗圃",
+        "probe": "WS-05",
+        "pct": 27.1,
+        "measured_at": "2026-11-29T04:58:00+08:00",
+        "arrived_at": "2026-11-29T04:59:00+08:00"
+      },
+      {
+        "zone": "温室苗圃",
+        "probe": "WS-07",
+        "pct": 27.2,
+        "measured_at": "2026-11-29T04:57:00+08:00",
+        "arrived_at": "2026-11-29T05:03:00+08:00"
+      },
+      {
+        "zone": "东侧迎宾带",
+        "probe": "DY-01",
+        "pct": 32.4,
+        "measured_at": "2026-11-29T04:42:00+08:00",
+        "arrived_at": "2026-11-29T04:47:00+08:00"
+      },
+      {
+        "zone": "东侧迎宾带",
+        "probe": "DY-06",
+        "pct": 31.8,
+        "measured_at": "2026-11-29T04:44:00+08:00",
+        "arrived_at": "2026-11-29T04:47:00+08:00"
+      },
+      {
+        "zone": "东侧迎宾带",
+        "probe": "DY-06",
+        "pct": 180,
+        "measured_at": "2026-11-29T04:46:00+08:00",
+        "arrived_at": "2026-11-29T04:48:00+08:00"
+      }
+    ],
+    "gauge": [
+      {
+        "zone": "中轴草地",
+        "observation": "RG-228-C",
+        "ended_at": "2026-11-29T03:44:00+08:00",
+        "posted_at": "2026-11-29T03:50:00+08:00",
+        "mm": 0.4
+      },
+      {
+        "zone": "北侧花境",
+        "observation": "RG-228-N",
+        "ended_at": "2026-11-29T03:45:00+08:00",
+        "posted_at": "2026-11-29T03:50:00+08:00",
+        "mm": 0.7
+      }
+    ],
+    "history": [
+      {
+        "id": "I-1106-C",
+        "soil": "砂壤土",
+        "crop": "黑麦草",
+        "before_pct": 20.2,
+        "rain_mm": 0.4,
+        "applied_mm": 7.5,
+        "runoff": 0.05,
+        "finished_at": "2026-11-06T17:00:00+08:00"
+      },
+      {
+        "id": "I-1111-C",
+        "soil": "砂壤土",
+        "crop": "黑麦草",
+        "before_pct": 22,
+        "rain_mm": 0,
+        "applied_mm": 5.8,
+        "runoff": 0.08,
+        "finished_at": "2026-11-11T17:00:00+08:00"
+      },
+      {
+        "id": "I-1129-C",
+        "soil": "砂壤土",
+        "crop": "黑麦草",
+        "before_pct": 20.4,
+        "rain_mm": 0.4,
+        "applied_mm": 10,
+        "runoff": 0.03,
+        "finished_at": "2026-11-29T17:00:00+08:00"
+      },
+      {
+        "id": "I-1120-N",
+        "soil": "壤土",
+        "crop": "茶花",
+        "before_pct": 24,
+        "rain_mm": 0.6,
+        "applied_mm": 6.2,
+        "runoff": 0.03,
+        "finished_at": "2026-11-20T17:00:00+08:00"
+      },
+      {
+        "id": "I-1113-N",
+        "soil": "壤土",
+        "crop": "茶花",
+        "before_pct": 25,
+        "rain_mm": 0.2,
+        "applied_mm": 7.8,
+        "runoff": 0.08,
+        "finished_at": "2026-11-13T17:00:00+08:00"
+      },
+      {
+        "id": "I-1114-N",
+        "soil": "壤土",
+        "crop": "茶花",
+        "before_pct": 24.8,
+        "rain_mm": 0.5,
+        "applied_mm": 9.9,
+        "runoff": 0.32,
+        "finished_at": "2026-11-14T17:00:00+08:00"
+      },
+      {
+        "id": "I-1116-W",
+        "soil": "泥炭土",
+        "crop": "樱草",
+        "before_pct": 27,
+        "rain_mm": 0,
+        "applied_mm": 5.9,
+        "runoff": 0.03,
+        "finished_at": "2026-11-16T17:00:00+08:00"
+      },
+      {
+        "id": "I-1121-W",
+        "soil": "泥炭土",
+        "crop": "樱草",
+        "before_pct": 26,
+        "rain_mm": 0,
+        "applied_mm": 6.3,
+        "runoff": 0.09,
+        "finished_at": "2026-11-21T17:00:00+08:00"
+      }
+    ],
+    "water_lines": [
+      {
+        "zone": "中轴草地",
+        "outlet": "阀 C-02",
+        "opens_at": "2026-11-29T06:00:00+08:00",
+        "closes_at": "2026-11-29T07:05:00+08:00",
+        "liters_min": 11.4,
+        "crew_walk_min": 3
+      },
+      {
+        "zone": "中轴草地",
+        "outlet": "阀 C-03",
+        "opens_at": "2026-11-29T08:00:00+08:00",
+        "closes_at": "2026-11-29T08:58:00+08:00",
+        "liters_min": 9,
+        "crew_walk_min": 4
+      },
+      {
+        "zone": "北侧花境",
+        "outlet": "阀 N-05",
+        "opens_at": "2026-11-29T06:20:00+08:00",
+        "closes_at": "2026-11-29T08:32:00+08:00",
+        "liters_min": 8,
+        "crew_walk_min": 8
+      },
+      {
+        "zone": "温室苗圃",
+        "outlet": "阀 W-07",
+        "opens_at": "2026-11-29T07:30:00+08:00",
+        "closes_at": "2026-11-29T08:55:00+08:00",
+        "liters_min": 12,
+        "crew_walk_min": 5
+      },
+      {
+        "zone": "东侧迎宾带",
+        "outlet": "阀 E-10",
+        "opens_at": "2026-11-29T08:12:00+08:00",
+        "closes_at": "2026-11-29T09:08:00+08:00",
+        "liters_min": 9,
+        "crew_walk_min": 4
+      },
+      {
+        "zone": "北侧花境",
+        "outlet": "阀 N-01",
+        "opens_at": "2026-11-29T06:05:00+08:00",
+        "closes_at": "2026-11-29T06:30:00+08:00",
+        "liters_min": 9,
+        "crew_walk_min": 17
+      }
+    ],
+    "closures": [
+      {
+        "zone": "*",
+        "reason": "市政管压巡检",
+        "opens_at": "2026-11-29T06:31:00+08:00",
+        "closes_at": "2026-11-29T06:42:00+08:00"
+      },
+      {
+        "zone": "中轴草地",
+        "reason": "晨跑线路开放",
+        "opens_at": "2026-11-29T07:00:00+08:00",
+        "closes_at": "2026-11-29T08:00:00+08:00"
+      },
+      {
+        "zone": "北侧花境",
+        "reason": "花境软管检修",
+        "opens_at": "2026-11-29T07:16:00+08:00",
+        "closes_at": "2026-11-29T07:45:00+08:00"
+      },
+      {
+        "zone": "温室苗圃",
+        "reason": "温室压力回路抢修",
+        "opens_at": "2026-11-29T06:00:00+08:00",
+        "closes_at": "2026-11-29T09:10:00+08:00"
+      }
+    ]
+  },
+  "empty": {
+    "name": "限水应急 · 全园停灌",
+    "query": "全部",
+    "as_of": "2026-11-29T05:25:00+08:00",
+    "opens_at": "2026-11-29T06:00:00+08:00",
+    "closes_at": "2026-11-29T09:10:00+08:00",
+    "budget_liters": 530,
+    "min_cycle_liters": 30,
+    "max_crew_walk_min": 12,
+    "zones": [
+      {
+        "name": "中轴草地",
+        "area_m2": 45,
+        "target_pct": 31,
+        "crop": "黑麦草",
+        "soil": "砂壤土",
+        "root_depth_mm": 110,
+        "maximum_mm": 8,
+        "efficiency": 0.75
+      },
+      {
+        "name": "北侧花境",
+        "area_m2": 33,
+        "target_pct": 37,
+        "crop": "茶花",
+        "soil": "壤土",
+        "root_depth_mm": 90,
+        "maximum_mm": 8.5,
+        "efficiency": 0.84
+      },
+      {
+        "name": "温室苗圃",
+        "area_m2": 25,
+        "target_pct": 38,
+        "crop": "樱草",
+        "soil": "泥炭土",
+        "root_depth_mm": 80,
+        "maximum_mm": 7,
+        "efficiency": 0.89
+      },
+      {
+        "name": "东侧迎宾带",
+        "area_m2": 46,
+        "target_pct": 29,
+        "crop": "黑麦草",
+        "soil": "砂壤土",
+        "root_depth_mm": 120,
+        "maximum_mm": 6,
+        "efficiency": 0.7
+      }
+    ],
+    "probes": [
+      {
+        "zone": "中轴草地",
+        "probe": "CX-17",
+        "pct": 20.1,
+        "measured_at": "2026-11-29T04:43:00+08:00",
+        "arrived_at": "2026-11-29T04:44:00+08:00"
+      },
+      {
+        "zone": "中轴草地",
+        "probe": "CX-22",
+        "pct": 20.7,
+        "measured_at": "2026-11-29T04:40:00+08:00",
+        "arrived_at": "2026-11-29T04:43:00+08:00"
+      },
+      {
+        "zone": "北侧花境",
+        "probe": "BH-08",
+        "pct": 24.3,
+        "measured_at": "2026-11-29T04:59:00+08:00",
+        "arrived_at": "2026-11-29T05:04:00+08:00"
+      },
+      {
+        "zone": "北侧花境",
+        "probe": "BH-10",
+        "pct": 25,
+        "measured_at": "2026-11-29T04:55:00+08:00",
+        "arrived_at": "2026-11-29T04:58:00+08:00"
+      },
+      {
+        "zone": "北侧花境",
+        "probe": "BH-10",
+        "pct": 36,
+        "measured_at": "2026-11-29T05:12:00+08:00",
+        "arrived_at": "2026-11-29T05:55:00+08:00"
+      },
+      {
+        "zone": "温室苗圃",
+        "probe": "WS-05",
+        "pct": 27.1,
+        "measured_at": "2026-11-29T04:58:00+08:00",
+        "arrived_at": "2026-11-29T04:59:00+08:00"
+      },
+      {
+        "zone": "温室苗圃",
+        "probe": "WS-07",
+        "pct": 27.2,
+        "measured_at": "2026-11-29T04:57:00+08:00",
+        "arrived_at": "2026-11-29T05:03:00+08:00"
+      },
+      {
+        "zone": "东侧迎宾带",
+        "probe": "DY-01",
+        "pct": 32.4,
+        "measured_at": "2026-11-29T04:42:00+08:00",
+        "arrived_at": "2026-11-29T04:47:00+08:00"
+      },
+      {
+        "zone": "东侧迎宾带",
+        "probe": "DY-06",
+        "pct": 31.8,
+        "measured_at": "2026-11-29T04:44:00+08:00",
+        "arrived_at": "2026-11-29T04:47:00+08:00"
+      },
+      {
+        "zone": "东侧迎宾带",
+        "probe": "DY-06",
+        "pct": 180,
+        "measured_at": "2026-11-29T04:46:00+08:00",
+        "arrived_at": "2026-11-29T04:48:00+08:00"
+      }
+    ],
+    "gauge": [
+      {
+        "zone": "中轴草地",
+        "observation": "RG-228-C",
+        "ended_at": "2026-11-29T03:44:00+08:00",
+        "posted_at": "2026-11-29T03:50:00+08:00",
+        "mm": 0.4
+      },
+      {
+        "zone": "北侧花境",
+        "observation": "RG-228-N",
+        "ended_at": "2026-11-29T03:45:00+08:00",
+        "posted_at": "2026-11-29T03:50:00+08:00",
+        "mm": 0.7
+      }
+    ],
+    "history": [
+      {
+        "id": "I-1106-C",
+        "soil": "砂壤土",
+        "crop": "黑麦草",
+        "before_pct": 20.2,
+        "rain_mm": 0.4,
+        "applied_mm": 7.5,
+        "runoff": 0.05,
+        "finished_at": "2026-11-06T17:00:00+08:00"
+      },
+      {
+        "id": "I-1111-C",
+        "soil": "砂壤土",
+        "crop": "黑麦草",
+        "before_pct": 22,
+        "rain_mm": 0,
+        "applied_mm": 5.8,
+        "runoff": 0.08,
+        "finished_at": "2026-11-11T17:00:00+08:00"
+      },
+      {
+        "id": "I-1129-C",
+        "soil": "砂壤土",
+        "crop": "黑麦草",
+        "before_pct": 20.4,
+        "rain_mm": 0.4,
+        "applied_mm": 10,
+        "runoff": 0.03,
+        "finished_at": "2026-11-29T17:00:00+08:00"
+      },
+      {
+        "id": "I-1120-N",
+        "soil": "壤土",
+        "crop": "茶花",
+        "before_pct": 24,
+        "rain_mm": 0.6,
+        "applied_mm": 6.2,
+        "runoff": 0.03,
+        "finished_at": "2026-11-20T17:00:00+08:00"
+      },
+      {
+        "id": "I-1113-N",
+        "soil": "壤土",
+        "crop": "茶花",
+        "before_pct": 25,
+        "rain_mm": 0.2,
+        "applied_mm": 7.8,
+        "runoff": 0.08,
+        "finished_at": "2026-11-13T17:00:00+08:00"
+      },
+      {
+        "id": "I-1114-N",
+        "soil": "壤土",
+        "crop": "茶花",
+        "before_pct": 24.8,
+        "rain_mm": 0.5,
+        "applied_mm": 9.9,
+        "runoff": 0.32,
+        "finished_at": "2026-11-14T17:00:00+08:00"
+      },
+      {
+        "id": "I-1116-W",
+        "soil": "泥炭土",
+        "crop": "樱草",
+        "before_pct": 27,
+        "rain_mm": 0,
+        "applied_mm": 5.9,
+        "runoff": 0.03,
+        "finished_at": "2026-11-16T17:00:00+08:00"
+      },
+      {
+        "id": "I-1121-W",
+        "soil": "泥炭土",
+        "crop": "樱草",
+        "before_pct": 26,
+        "rain_mm": 0,
+        "applied_mm": 6.3,
+        "runoff": 0.09,
+        "finished_at": "2026-11-21T17:00:00+08:00"
+      }
+    ],
+    "water_lines": [
+      {
+        "zone": "中轴草地",
+        "outlet": "阀 C-02",
+        "opens_at": "2026-11-29T06:00:00+08:00",
+        "closes_at": "2026-11-29T07:05:00+08:00",
+        "liters_min": 11.4,
+        "crew_walk_min": 3
+      },
+      {
+        "zone": "中轴草地",
+        "outlet": "阀 C-03",
+        "opens_at": "2026-11-29T08:00:00+08:00",
+        "closes_at": "2026-11-29T08:58:00+08:00",
+        "liters_min": 9,
+        "crew_walk_min": 4
+      },
+      {
+        "zone": "北侧花境",
+        "outlet": "阀 N-05",
+        "opens_at": "2026-11-29T06:20:00+08:00",
+        "closes_at": "2026-11-29T08:32:00+08:00",
+        "liters_min": 8,
+        "crew_walk_min": 8
+      },
+      {
+        "zone": "温室苗圃",
+        "outlet": "阀 W-07",
+        "opens_at": "2026-11-29T07:30:00+08:00",
+        "closes_at": "2026-11-29T08:55:00+08:00",
+        "liters_min": 12,
+        "crew_walk_min": 5
+      },
+      {
+        "zone": "东侧迎宾带",
+        "outlet": "阀 E-10",
+        "opens_at": "2026-11-29T08:12:00+08:00",
+        "closes_at": "2026-11-29T09:08:00+08:00",
+        "liters_min": 9,
+        "crew_walk_min": 4
+      },
+      {
+        "zone": "北侧花境",
+        "outlet": "阀 N-01",
+        "opens_at": "2026-11-29T06:05:00+08:00",
+        "closes_at": "2026-11-29T06:30:00+08:00",
+        "liters_min": 9,
+        "crew_walk_min": 17
+      }
+    ],
+    "closures": [
+      {
+        "zone": "*",
+        "reason": "全园供水暂停",
+        "opens_at": "2026-11-29T06:00:00+08:00",
+        "closes_at": "2026-11-29T09:10:00+08:00"
+      }
+    ]
+  }
+}

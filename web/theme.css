@@ -1,0 +1,12 @@
+:root {
+ --forest:#1c493c; --deep:#10382b; --meadow:#e9f2e5; --moss:#587446; --fern:#c6dda9;
+ --accent:#78a65a; --dirt:#f3ead8; --edge:#c6d7bc; --bg:#f9fcf7; --text:#1c372d;
+ --draw:#447668; --shell:187px; --pane:18px; --radius:12px; --spacing:17px;
+ --font-ui:'Avenir Next','Hiragino Sans GB',sans-serif;
+}
+html { background:var(--bg); }
+body { margin:0; color:var(--text); font:14px/1.53 var(--font-ui); font-variant-numeric:tabular-nums; }
+a { color:var(--forest); text-decoration-thickness:1px; text-underline-offset:3px; }
+:where(button,input,select) { font:inherit; color:inherit; }
+:where(a,button,input,select):focus-visible { outline:3px solid var(--draw); outline-offset:3px; }
+[hidden] { display:none!important; }

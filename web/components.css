@@ -1,0 +1,31 @@
+.wordmark { font-size:23px; font-weight:850; white-space:nowrap; text-decoration:none; }
+.stamp { display:inline-block; border-radius:85% 0 80% 10%; background:var(--accent); width:17px; height:15px; margin-right:7px; transform:rotate(-13deg); }
+.rail nav { display:grid; gap:3px; }
+.rail nav button { appearance:none; border:0; background:transparent; text-align:left; border-radius:20px; padding:6px 10px; cursor:pointer; }
+.rail nav button[aria-pressed=true] { background:var(--fern); color:var(--deep); font-weight:800; }
+.api-link { margin-top:auto; }
+.heading p { margin:0; color:var(--fern); }
+.heading h1 { margin:4px 0 19px; font-size:clamp(1.6rem,4vw,2.8rem); font-weight:850; }
+form { display:grid; grid-template-columns:minmax(0,.7fr) minmax(0,1fr) auto; align-items:end; gap:8px; }
+form label { display:grid; gap:3px; color:var(--meadow); }
+form input,form select { min-width:0; padding:7px 9px; color:var(--deep); border:1px solid var(--edge); border-radius:5px; background:var(--bg); }
+#search { background:var(--fern); color:var(--deep); font-weight:800; padding:8px 14px; border:0; border-radius:5px; cursor:pointer; }
+.kpis div { display:grid; padding:12px; gap:3px; border-right:1px solid var(--edge); }
+.kpis div span { color:var(--moss); }
+.kpis div strong { text-align:right; font-size:clamp(1.1rem,3vw,1.9rem); }
+.panel { min-width:0; padding:var(--pane); border:1px solid var(--edge); border-radius:var(--radius); background:#fff; }
+.panel-head { display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:8px; }
+.panel-head h2 { margin:0; font-size:17px; }
+.water-window { display:grid; width:100%; grid-template-columns:minmax(85px,.8fr) minmax(80px,1fr) minmax(80px,1fr) minmax(22px,.65fr) 65px; gap:8px; align-items:center; text-align:left; border:0; border-top:1px solid var(--edge); background:var(--bg); padding:9px; cursor:pointer; }
+.candidates { margin-top:12px; }
+.water-window[aria-pressed=true] { background:var(--meadow); box-shadow:inset 3px 0 var(--draw); }
+.water-window b { text-align:right; }
+.water-meter { height:9px; border-radius:5px; background:linear-gradient(to right,var(--accent) var(--fill),var(--dirt) var(--fill)); }
+.details-panel h3 { color:var(--draw); }
+.data-pairs { display:grid; grid-template-columns:minmax(80px,.5fr) minmax(0,1fr); gap:7px; margin-bottom:0; }
+.data-pairs dd { overflow-wrap:anywhere; margin:0; }
+.data-pairs dt, .empty { color:var(--moss); }
+.stage-field { border-bottom:1px solid var(--edge); padding:9px; } summary { cursor:pointer; }
+pre { white-space:pre-wrap; overflow-wrap:anywhere; }
+footer { background:var(--meadow); display:flex; justify-content:space-between; }
+@media(max-width:738px){.water-window{grid-template-columns:repeat(2,minmax(0,1fr))}.water-window .water-meter{align-self:center}}

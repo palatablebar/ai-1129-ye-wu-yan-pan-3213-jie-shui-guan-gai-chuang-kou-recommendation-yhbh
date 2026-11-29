@@ -1,0 +1,9 @@
+.app { min-height:100dvh; display:grid; grid-template-columns:var(--shell) minmax(0,1fr); }
+.rail { min-width:0; background:var(--meadow); padding:18px 14px; display:flex; flex-direction:column; border-right:1px solid var(--edge); gap:21px; }
+.work { display:flex; min-width:0; flex-direction:column; }
+.topbar { background:var(--forest); color:var(--bg); padding:26px clamp(17px,4vw,48px); }
+main { padding:0 clamp(17px,4vw,48px) 18px; }
+.kpis { display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); background:var(--bg); border:1px solid var(--edge); border-radius:0 0 var(--radius) var(--radius); }
+.results-grid { display:grid; grid-template-columns: minmax(0,1fr); gap:var(--spacing); margin-top:var(--spacing); }
+footer { margin-top:auto; padding:13px clamp(17px,4vw,48px); }
+@media(max-width:660px){.app{display:block}.rail nav{display:flex;flex-wrap:wrap}.rail{gap:8px}.kpis{grid-template-columns:repeat(2,minmax(0,1fr))}.topbar form{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.topbar #search{grid-column:1/-1}}
