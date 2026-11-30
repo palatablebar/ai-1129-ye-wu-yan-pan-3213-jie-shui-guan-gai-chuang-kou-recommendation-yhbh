@@ -27,5 +27,14 @@ form input,form select { min-width:0; padding:7px 9px; color:var(--deep); border
 .data-pairs dt, .empty { color:var(--moss); }
 .stage-field { border-bottom:1px solid var(--edge); padding:9px; } summary { cursor:pointer; }
 pre { white-space:pre-wrap; overflow-wrap:anywhere; }
+.borrow-tag { font-style:normal; background:var(--dirt); color:var(--deep); border-radius:10px; padding:2px 8px; font-size:12px; }
+.basis-note { color:var(--draw); margin:0 0 8px; }
+.basis-audit { display:grid; grid-template-columns:repeat(auto-fit,minmax(280px,1fr)); gap:14px; margin-top:10px; }
+.audit-block { border:1px solid var(--edge); border-radius:8px; padding:12px; background:var(--bg); }
+.audit-block h4 { margin:0 0 8px; color:var(--forest); }
+.basis-line { display:grid; gap:2px; margin:0 0 9px; padding-bottom:8px; border-bottom:1px dashed var(--edge); }
+.basis-line strong { color:var(--deep); }
+.basis-line span { color:var(--moss); font-size:13px; }
+.basis-line.excluded strong { color:#8a5a2b; }
 footer { background:var(--meadow); display:flex; justify-content:space-between; }
 @media(max-width:738px){.water-window{grid-template-columns:repeat(2,minmax(0,1fr))}.water-window .water-meter{align-self:center}}

@@ -10,6 +10,10 @@ class Demand:
     supply_mm: float
     requested_liters: int
     confidence: float
+    safe_cap_mm: float
+    safe_cap_liters: int
+    fit_method: str
+    borrowed: bool
 
 
 @dataclass(frozen=True)
@@ -25,6 +29,10 @@ class Proposal:
     weight: float
     crew_walk_min: int
     reason: str
+    safe_cap_mm: float
+    safe_cap_liters: int
+    fit_method: str
+    borrowed: bool
 
 
 USEFUL_RAIN_FRACTION = .65

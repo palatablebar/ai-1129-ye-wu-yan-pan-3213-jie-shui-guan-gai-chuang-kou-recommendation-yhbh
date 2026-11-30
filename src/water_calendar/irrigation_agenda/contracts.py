@@ -15,6 +15,10 @@ class Job:
     weight: float
     crew_walk_min: int
     reason: str
+    safe_cap_mm: float = 0.0
+    safe_cap_liters: int = 0
+    fit_method: str = ''
+    borrowed: bool = False
 
     @property
     def benefit(self):

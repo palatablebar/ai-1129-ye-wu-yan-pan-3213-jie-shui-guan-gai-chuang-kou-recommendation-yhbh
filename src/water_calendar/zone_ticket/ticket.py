@@ -27,6 +27,7 @@ def words(text):
 
 
 def parse_zone(raw):
+    region = str(raw.get('region', '本区')).strip() or '本区'
     return Zone(
         name=raw['name'].strip(),
         area_m2=number(raw['area_m2'], '地块面积', .1, 50000),
@@ -36,6 +37,7 @@ def parse_zone(raw):
         soil=raw['soil'].strip(),
         efficiency=number(raw['efficiency'], '滴灌效率', .1, 1),
         maximum_mm=number(raw['maximum_mm'], '单轮最大补水', .1, 100),
+        region=region,
     )
 
 

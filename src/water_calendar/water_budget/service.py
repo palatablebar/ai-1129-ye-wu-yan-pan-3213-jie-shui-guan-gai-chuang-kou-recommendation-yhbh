@@ -14,6 +14,8 @@ def run(case, prior):
     probes = prior['probe_watermark']['observed']
     advisories = prior['soil_casebook']['recommendations']
     windows = prior['watering_bans']['windows']
-    demands, candidates, below = water_plan(ticket, probes, advisories, windows)
-    return {'demands': [asdict(demands[key]) for key in sorted(demands)], 'below_cycle': below,
+    demands, candidates, below, rejections = water_plan(ticket, probes, advisories, windows)
+    return {'demands': [asdict(demands[key]) for key in sorted(demands)],
+            'below_cycle': below,
+            'rejected_windows': rejections,
             'candidates': [prepare(candidate) for candidate in candidates]}

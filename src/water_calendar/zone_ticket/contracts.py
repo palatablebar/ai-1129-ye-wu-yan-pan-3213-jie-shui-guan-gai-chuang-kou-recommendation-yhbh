@@ -12,6 +12,7 @@ class Zone:
     soil: str
     efficiency: float
     maximum_mm: float
+    region: str = '本区'
 
 
 @dataclass(frozen=True)

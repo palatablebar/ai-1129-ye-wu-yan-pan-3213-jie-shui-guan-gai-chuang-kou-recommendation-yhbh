@@ -4,13 +4,16 @@ const control = {cases: [], modules: [], report: null, request: 0, stage: '', se
 const titles = {
     id: '编号', score: '排序分', reason: '入选依据', reasons: '入选依据', zone: '分区',
     liters: '用水量（升）', starts_at: '开始', ends_at: '结束', soil_deficit_mm: '土壤缺水（毫米）',
+    safe_cap_mm: '安全上限（毫米）', safe_cap_liters: '安全上限（升）', fit_method: '投水依据',
+    borrowed: '是否借用邻区', basis: '依据说明', local_sample_count: '本区样本数',
+    region: '区域', outlet: '阀门', crew_walk_min: '班组步行（分钟）', minutes: '处理时长', cost: '成本',
+    min_cycle_liters: '单次最小水量（升）', window_capacity_liters: '时窗可投水量（升）',
     sold_on: '成交日期', sale_price: '成交价', adjusted_price: '折算价', weight: '样本权重',
     condition: '成色', date: '原刊日期', edition: '版次', excerpt: '原文摘录', citations: '出处',
     procedure: '返修工艺', approval: '放行结论', paper_lot: '纸批', same_lot: '同批纸张',
     zone_matches: '匹配部位', recurrence_risk: '复发风险', known_followups: '已回访批数',
     delay_min: '延后（分钟）', shifted_kwh: '移动电量（千瓦时）', recovery_buffer_kw: '回补余量（千瓦）',
-    event_peak_before_kw: '原事件峰值（千瓦）', event_peak_after_kw: '新事件峰值（千瓦）',
-    outlet: '阀门', crew_walk_min: '班组步行（分钟）', minutes: '处理时长', cost: '成本'
+    event_peak_before_kw: '原事件峰值（千瓦）', event_peak_after_kw: '新事件峰值（千瓦）'
 };
 const number = new Intl.NumberFormat('zh-CN', {maximumFractionDigits: 3});
 function element(tag, value, className = '') {
@@ -117,6 +120,7 @@ function draw() {
         step.setAttribute('aria-pressed', String(step.dataset.stage === control.stage));
     }
     byId('overview').hidden = !!control.stage;
+    byId('basis-panel').hidden = !!control.stage;
     byId('stage-view').hidden = !control.stage;
     if (control.stage) {
         const module = control.modules.find(item => item.key === control.stage);
@@ -125,6 +129,7 @@ function draw() {
         presentStage(report.stages[control.stage]);
         return;
     }
+    byId('basis-audit').replaceChildren(renderBasisAudit(report));
     const output = byId('candidates');
     const items = report.results.map((candidate, index) => renderCandidate(candidate, index, report));
     for (const [index, item] of items.entries()) {

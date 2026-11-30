@@ -10,6 +10,11 @@ def from_candidate(row):
     return Job(**attributes)
 
 
+def cap_rank(job):
+    """按预测上限重排：安全投水上限高的地块优先进入班次，收益作平局键。"""
+    return (-job.safe_cap_liters, -job.benefit, job.starts_at, job.id)
+
+
 def compatible(previous, current):
     if previous is None:
         return True
@@ -34,7 +39,8 @@ def prune(states):
 
 def select(candidates, budget):
     feasible = [job for job in candidates if 0 < job.liters <= budget and job.benefit > 0]
-    ordered = sorted(feasible, key=lambda j: (-j.benefit, j.starts_at, j.id))[:MAX_SEARCH_JOBS]
+    # 先用预测上限（再用收益）截断搜索规模，随后仍按时间序做可行组合搜索。
+    ordered = sorted(feasible, key=cap_rank)[:MAX_SEARCH_JOBS]
     ordered.sort(key=lambda j: (j.starts_at, j.ends_at, j.id))
     states = ((frozenset(), State(0.0, 0, ())),)
     for job in ordered:
@@ -56,5 +62,4 @@ def alternatives(candidates, committed):
     for item in candidates:
         if item.id not in committed:
             choices[item.zone].append(item)
-    return {zone: sorted(rows, key=lambda j: (-j.benefit, j.starts_at, j.id))[0]
-            for zone, rows in sorted(choices.items())}
+    return {zone: sorted(rows, key=cap_rank)[0] for zone, rows in sorted(choices.items())}
